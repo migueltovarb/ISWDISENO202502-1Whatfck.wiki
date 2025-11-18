@@ -3,7 +3,7 @@
 Bienvenido a la documentación del proyecto "Aplicación de Registro y Seguimiento de Reclamos".
 
 ## Descripción del Proyecto
-Una empresa de servicios públicos necesita un sistema de tickets donde clientes registren reclamos, soporte técnico responda con soluciones, y administradores gestionen el sistema. Incluye cierre automático de tickets si no hay respuesta en 3 días. El sistema soporta 3 tipos de usuarios: clientes, soporte y administradores.
+Una empresa de servicios públicos necesita un sistema de tickets donde los clientes puedan registrar reclamos, y el soporte técnico pueda responder con soluciones y gestionar los estados de los reclamos. El sistema incluye cierre automático de tickets si no hay respuesta del cliente en 3 días. El sistema soporta 3 tipos de usuarios: clientes, soporte y el sistema de notificaciones para envío de correos.
 
 ## Contenido de la Documentación
 
@@ -15,4 +15,4 @@ Una empresa de servicios públicos necesita un sistema de tickets donde clientes
 - [6. Diagrama de Vista de Desarrollo](6.-Diagrama-de-vista-de-desarrollo.md) - Arquitectura en capas.
 - [7. Diagrama de Componentes](7.-Diagrama-de-Componentes.md) - Componentes principales del sistema, incluyendo módulos de soporte y administración.
 
-Esta documentación representa el avance inicial para el curso de Diseño de Software, con un modelo de tickets completo para gestión de reclamos.
+Esta documentación representa el avance inicial para el curso de Diseño de Software, con un modelo de tickets completo y ajustado a los roles actuales del sistema, permitiendo registrar, gestionar y notificar reclamos de manera organizada y eficiente.
