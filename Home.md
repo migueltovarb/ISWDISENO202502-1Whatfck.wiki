@@ -11,8 +11,6 @@ Una empresa de servicios públicos necesita un sistema de tickets donde los clie
 - **Backend:** Java puro con arquitectura MVC
 - **Base de Datos:** MongoDB (dockerizada)
 - **Interfaz:** Consola de comandos
-- **API REST:** Disponible para testing con Postman
-- **Frontend:** No implementado (referencias para futuro desarrollo)
 
 ## Contenido de la Documentación
 
